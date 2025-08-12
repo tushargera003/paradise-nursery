@@ -1,5 +1,6 @@
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
+import { Link } from "react-router-dom";
 import {
   removeFromCart,
   increaseQuantity,
@@ -62,9 +63,9 @@ function ShoppingCart() {
           <button className="checkout-button" onClick={handleCheckout}>
             Checkout
           </button>
-          <a className="continue-shopping-button" href="#products">
+          <Link className="continue-shopping-button" to="/products">
             Continue Shopping
-          </a>
+          </Link>
         </>
       )}
     </div>

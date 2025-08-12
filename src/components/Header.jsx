@@ -1,12 +1,17 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
-function Header() {
+function Header({ cartItemCount }) {
   return (
     <header>
-      <h1>Paradise Nursery</h1>
+      <Link to="/">
+        {" "}
+        <h1>Paradise Nursery</h1>
+      </Link>
+
       <nav>
-        <a href="#products">Products</a>
-        <a href="#cart">Cart</a>
+        <Link to="/products">Products</Link>
+        <Link to="/cart">Cart ({cartItemCount})</Link>
       </nav>
     </header>
   );
